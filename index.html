@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Pet Store</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <h1>Pet Store</h1>
+
+    <form id="petForm">
+        <input type="text" id="name" placeholder="Nombre">
+        <input type="text" id="description" placeholder="Descripción">
+        <input type="url" id="image" placeholder="URL de la imagen">
+        <input type="date" id="birthdate">
+        <input type="number" id="price" placeholder="Precio">
+        <input type="text" id="code" placeholder="Código Ej: (CAT123)">
+        <label><input type="checkbox" id="sold"> Vendido</label>
+        <button type="submit" id="submitBtn">Añadir mascota</button>
+        <p id="error"></p>
+    </form>
+
+    <div id="petList"></div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
